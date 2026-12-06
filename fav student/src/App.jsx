@@ -6,7 +6,7 @@ import StudentList from "./Pages/StudentList";
 import FavouriteStudents from "./Pages/FavouriteStudents";
 
 import "./index.css";
-import "./App.css";
+import "./app.css";
 
 function App() {
     return (

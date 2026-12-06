@@ -1,6 +1,7 @@
 import { useContext } from "react";
 import { StudentContext } from "../Context/StudentContext";
 import FavouriteCard from "../Components/FavouriteCard";
+import '../index.css';
 
 function FavouriteStudents() {
 
